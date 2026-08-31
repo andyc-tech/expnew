@@ -1,0 +1,6 @@
+# Bulk image downloads from scripts/extract-images.js — never commit these.
+# The originals live in the WordPress media library; re-run the script to fetch them.
+extracted-images/
+
+node_modules/
+.DS_Store
