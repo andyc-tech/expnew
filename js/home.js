@@ -43,6 +43,14 @@
     });
   });
 
+  // Model filter chips
+  const filters = document.querySelectorAll("[data-filter]");
+  filters.forEach((btn) => btn.addEventListener("click", () => {
+    const f = btn.dataset.filter;
+    filters.forEach((b) => { const on = b === btn; b.classList.toggle("is-active", on); b.setAttribute("aria-pressed", String(on)); });
+    document.querySelectorAll(".card[data-group]").forEach((c) => { c.hidden = f !== "all" && c.dataset.group !== f; });
+  }));
+
   // Mobile lead bar appears once the hero's own buttons scroll away
   const bar = document.querySelector("[data-leadbar]");
   const heroActions = document.querySelector(".hero__actions");
