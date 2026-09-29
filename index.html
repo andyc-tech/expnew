@@ -4,15 +4,46 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Explorer Van | Luxury Conversion Vans</title>
-  <meta name="description" content="Hand-finished luxury conversion vans on Ford Transit, Chevrolet Express and GMC Savana. Seating for seven or nine, crafted for the way you travel.">
+  <meta name="description" content="Luxury conversion vans on Chevrolet Express, GMC Savana, Ford Transit and Mercedes-Benz Sprinter. Family-owned in Warsaw, Indiana since 1980. Design your van or talk to a van specialist.">
   <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Explorer Van | Luxury Conversion Vans">
+  <meta property="og:description" content="Family-owned in Warsaw, Indiana since 1980. Design your van or talk to a van specialist.">
   <link rel="icon" type="image/png" href="assets/brand/explorer-van-favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/brand/EXPLORER-VANS-015.webp" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+  <!-- Phones get a 58 KB crop of the hero; wider screens get the full 1920px photo. -->
+  <link rel="preload" as="image" href="img/hero-phone.webp" media="(max-width: 700px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/brand/EXPLORER-VANS-015.webp" media="(min-width: 701px)" fetchpriority="high">
   <link rel="stylesheet" href="css/home.css">
-  <script>document.documentElement.classList.add("js")</script>
+  <script>
+    // Hide-then-reveal only while home.js is healthy; if it never runs, show everything.
+    document.documentElement.classList.add("js");
+    setTimeout(function () { if (!window.__explorerReady) document.documentElement.classList.remove("js"); }, 3000);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Explorer Van",
+    "url": "https://www.explorervan.com/",
+    "foundingDate": "1980-11-01",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2749 N. Fox Farm Road",
+      "addressLocality": "Warsaw",
+      "addressRegion": "IN",
+      "postalCode": "46580",
+      "addressCountry": "US"
+    },
+    "contactPoint": [
+      { "@type": "ContactPoint", "contactType": "sales", "telephone": "+1-574-267-7666" },
+      { "@type": "ContactPoint", "contactType": "customer service", "name": "Parts", "telephone": "+1-800-926-7878" },
+      { "@type": "ContactPoint", "contactType": "customer service", "name": "Service", "telephone": "+1-800-926-7685" }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -26,12 +57,15 @@
 
       <nav class="nav__links" aria-label="Primary">
         <a href="#models">Models</a>
-        <a href="#craft">Craftsmanship</a>
-        <a href="#life">Lifestyle</a>
+        <a href="#why">Why Explorer</a>
+        <a href="#how">How it works</a>
       </nav>
 
-      <a class="nav__phone" href="tel:+15742677666" data-lead="call-header"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>574-267-7666</span></a>
-      <a class="btn btn--gold nav__cta" href="https://www.explorervan.com/customize-your-van/" data-lead="build-header">Build your van</a>
+      <a class="nav__phone" href="tel:+15742677666" data-lead="call-header" aria-label="Talk to a van specialist, 574-267-7666">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        <span class="nav__phone-text"><small>Talk to a van specialist</small>574-267-7666</span>
+      </a>
+      <a class="btn btn--primary nav__cta" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-header">Design your van</a>
 
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
         <span class="sr-only">Menu</span>
@@ -42,200 +76,298 @@
     <div class="menu" id="menu" hidden data-menu>
       <nav aria-label="Mobile">
         <a href="#models">Models</a>
-        <a href="#craft">Craftsmanship</a>
-        <a href="#life">Lifestyle</a>
-        <a href="https://www.explorervan.com/request-a-brochure/">Request a brochure</a>
+        <a href="#why">Why Explorer</a>
+        <a href="#how">How it works</a>
+        <a href="#gallery">Gallery</a>
       </nav>
       <div class="menu__leads">
-        <a class="btn btn--gold" href="https://www.explorervan.com/customize-your-van/" data-lead="build-menu">Build your van</a>
-        <a class="btn btn--ghost" href="tel:+15742677666" data-lead="call-menu">Call sales 574-267-7666</a>
+        <a class="btn btn--primary" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-menu">Design your van</a>
+        <a class="btn btn--ghost btn--call" href="tel:+15742677666" data-lead="call-menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          <span class="btn__stack"><span class="btn__label">Talk to a van specialist</span><span class="btn__num">574-267-7666</span></span>
+        </a>
+        <a class="menu__quiet" href="https://www.explorervan.com/request-a-brochure/">Request a brochure</a>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
+    <!-- Hero: one photo, one headline, the two lead actions -->
     <section class="hero" id="top">
-      <img class="hero__img" src="assets/brand/EXPLORER-VANS-015.webp" alt="A gloss-black Explorer conversion van on a brick drive, the Explorer globe badge on its grille" fetchpriority="high" width="1920" height="967">
+      <picture>
+        <source media="(max-width: 700px)" srcset="img/hero-phone.webp" width="840" height="967">
+        <img class="hero__img" src="assets/brand/EXPLORER-VANS-015.webp" alt="The front of a gloss-black Explorer conversion van, headlights on, parked on a brick drive" fetchpriority="high" width="1920" height="967">
+      </picture>
       <div class="hero__shade" aria-hidden="true"></div>
       <div class="hero__content wrap">
         <p class="eyebrow reveal">Luxury conversion vans</p>
         <h1 class="hero__title reveal">Built to<br>arrive</h1>
-        <p class="hero__lede reveal">Hand-finished luxury vans for seven or nine. Quilted leather, a quiet cabin, and room for everyone.</p>
+        <p class="hero__lede reveal">Quilted captain's chairs, a quiet cabin and room for everyone. Built in Warsaw, Indiana, by a family-owned company since 1980.</p>
         <div class="hero__actions reveal">
-          <a class="btn btn--gold" href="https://www.explorervan.com/customize-your-van/" data-lead="build-hero">Build your van</a>
-          <a class="btn btn--ghost" href="tel:+15742677666" data-lead="call-hero"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call 574-267-7666</a>
+          <a class="btn btn--primary" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-hero">Design your van</a>
+          <a class="btn btn--ghost btn--call" href="tel:+15742677666" data-lead="call-hero">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+            <span class="btn__stack"><span class="btn__label">Talk to a van specialist</span><span class="btn__num">574-267-7666</span></span>
+          </a>
         </div>
       </div>
-      <a class="hero__scroll" href="#intro" aria-label="Scroll to learn more"><span></span></a>
+      <a class="hero__scroll" href="#models" aria-label="Scroll to the models"><span></span></a>
     </section>
 
-    <!-- Statement -->
-    <section class="intro wrap" id="intro">
-      <p class="intro__kicker eyebrow reveal">Built in Warsaw, Indiana</p>
-      <p class="intro__statement reveal">Not a van with nicer seats. A private lounge <em>that goes anywhere.</em></p>
-      <dl class="stats reveal">
-        <div><dt>7 or 9</dt><dd>Passenger layouts</dd></div>
-        <div><dt>6</dt><dd>Models to choose from</dd></div>
-        <div><dt>1</dt><dd>Globe on every seat</dd></div>
-      </dl>
-    </section>
-
-    <!-- Models -->
+    <!-- Models: the most important choice on the site, straight after the hero -->
     <section class="models light" id="models" aria-labelledby="models-title">
-      <div class="wrap section-head section-head--split">
-        <div>
-          <p class="eyebrow reveal">The lineup</p>
-          <h2 id="models-title" class="h2 reveal">Find your <em>Explorer</em></h2>
-        </div>
-        <div class="filters reveal" role="group" aria-label="Filter models">
-          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+      <div class="wrap section-head">
+        <p class="eyebrow reveal">The lineup</p>
+        <h2 id="models-title" class="h2 reveal">Find your <em>Explorer</em></h2>
+        <div class="filters reveal" role="group" aria-label="Filter models by platform">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All models</button>
           <button type="button" class="filter" data-filter="chevy" aria-pressed="false">Chevrolet &amp; GMC</button>
           <button type="button" class="filter" data-filter="ford" aria-pressed="false">Ford Transit</button>
           <button type="button" class="filter" data-filter="sprinter" aria-pressed="false">Mercedes-Benz</button>
         </div>
       </div>
-      <div class="cards wrap">
-          <article class="card reveal" data-group="chevy">
-            <div class="card__media">
-              <img class="card__photo" src="assets/brand/EXPLORER-VANS-044.webp" alt="The chrome grille and Explorer globe plate of a champagne Chevrolet Express conversion" loading="lazy" width="1920" height="1080">
-              <img class="card__plan" src="assets/diagrams/7pass_overheads_seethru-chevy-gmc.webp" alt="Overhead floor plan of the 7-passenger Chevrolet and GMC layout, seats up and folded for cargo" loading="lazy" width="810" height="691">
+
+      <div class="cards wrap" data-cards>
+        <article class="card reveal" data-group="chevy">
+          <div class="card__media">
+            <img class="card__photo" src="assets/lifestyle/Explorer_Chevy_Shop_0034.jpg" alt="A charcoal Explorer Chevrolet Express conversion parked outside a boutique, the globe plate on its grille" loading="lazy" width="1280" height="853">
+            <img class="card__plan" src="assets/diagrams/7pass_overheads_seethru-chevy-gmc.webp" alt="Overhead floor plan of the 7 passenger Chevrolet and GMC layout, with the seats up and folded for cargo" loading="lazy" width="810" height="691">
+            <div class="card__view" role="group" aria-label="Show photo or floor plan">
+              <button type="button" class="card__view-btn is-active" data-view="photo" aria-pressed="true">Photo</button>
+              <button type="button" class="card__view-btn" data-view="plan" aria-pressed="false">Floor plan</button>
             </div>
-            <div class="card__body">
-              <p class="card__make">Chevrolet &amp; GMC</p>
-              <h3 class="card__name"><a href="https://www.explorervan.com/7-passenger-chevy-gmc/">7 Passenger</a></h3>
-              <p class="card__line">Four quilted captain&#39;s chairs and a power rear sofa that folds flat for cargo.</p>
-              <dl class="card__specs"><div><dt>Seats</dt><dd>7</dd></div><div><dt>Platform</dt><dd>Chevrolet Express / GMC Savana</dd></div></dl>
-              <div class="card__actions">
-                <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/customize-your-van/" data-lead="build-chevy">Build this van</a>
-                <button class="link-arrow card__toggle" type="button" aria-pressed="false" data-plan-toggle>Floor plan</button>
-              </div>
+          </div>
+          <div class="card__body">
+            <p class="card__make">Chevrolet &amp; GMC</p>
+            <h3 class="card__name"><a href="https://www.explorervan.com/7-passenger-chevy-gmc/">7 Passenger</a></h3>
+            <p class="card__line">Two captain's chairs in the second row and a rear sofa that folds down for cargo.</p>
+            <dl class="card__specs">
+              <div><dt>Seats</dt><dd>7</dd></div>
+              <div><dt>Platform</dt><dd>Chevrolet Express / GMC Savana</dd></div>
+            </dl>
+            <div class="card__actions">
+              <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-card-chevy-7">Design this van</a>
+              <a class="link-arrow" href="https://www.explorervan.com/7-passenger-chevy-gmc/">Explore</a>
             </div>
-          </article>
-          <article class="card reveal" data-group="chevy">
-            <div class="card__media">
-              <img class="card__photo" src="assets/lifestyle/Explorer_Chevy_Soccer_0697.jpg" alt="A soccer team beside a champagne Explorer Chevy with every door open" loading="lazy" width="1280" height="853">
-              <img class="card__plan" src="assets/diagrams/9pass_overheads_seethru-chevy-gmc.webp" alt="Overhead floor plan of the 9-passenger Chevrolet and GMC layout, seats up and folded for cargo" loading="lazy" width="810" height="691">
+          </div>
+        </article>
+
+        <article class="card reveal" data-group="chevy">
+          <div class="card__media">
+            <img class="card__photo" src="assets/lifestyle/Explorer_Chevy_Soccer_0697.jpg" alt="A soccer team beside a champagne Explorer Chevrolet Express with every door open" loading="lazy" width="1280" height="853">
+            <img class="card__plan" src="assets/diagrams/9pass_overheads_seethru-chevy-gmc.webp" alt="Overhead floor plan of the 9 passenger Chevrolet and GMC layout, with the seats up and folded for cargo" loading="lazy" width="810" height="691">
+            <div class="card__view" role="group" aria-label="Show photo or floor plan">
+              <button type="button" class="card__view-btn is-active" data-view="photo" aria-pressed="true">Photo</button>
+              <button type="button" class="card__view-btn" data-view="plan" aria-pressed="false">Floor plan</button>
             </div>
-            <div class="card__body">
-              <p class="card__make">Chevrolet &amp; GMC</p>
-              <h3 class="card__name"><a href="https://www.explorervan.com/9-passenger-chevy-gmc/">9 Passenger</a></h3>
-              <p class="card__line">Room for the whole team, with the lounge feel intact.</p>
-              <dl class="card__specs"><div><dt>Seats</dt><dd>9</dd></div><div><dt>Platform</dt><dd>Chevrolet Express / GMC Savana</dd></div></dl>
-              <div class="card__actions">
-                <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/customize-your-van/" data-lead="build-chevy">Build this van</a>
-                <button class="link-arrow card__toggle" type="button" aria-pressed="false" data-plan-toggle>Floor plan</button>
-              </div>
+          </div>
+          <div class="card__body">
+            <p class="card__make">Chevrolet &amp; GMC</p>
+            <h3 class="card__name"><a href="https://www.explorervan.com/9-passenger-chevy-gmc/">9 Passenger</a></h3>
+            <p class="card__line">Four captain's chairs over two rows, plus a rear sofa that folds down for cargo.</p>
+            <dl class="card__specs">
+              <div><dt>Seats</dt><dd>9</dd></div>
+              <div><dt>Platform</dt><dd>Chevrolet Express / GMC Savana</dd></div>
+            </dl>
+            <div class="card__actions">
+              <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-card-chevy-9">Design this van</a>
+              <a class="link-arrow" href="https://www.explorervan.com/9-passenger-chevy-gmc/">Explore</a>
             </div>
-          </article>
-          <article class="card reveal" data-group="ford">
-            <div class="card__media">
-              <img class="card__photo" src="assets/brand/EXPLORER-VANS-017.webp" alt="A guest steps out of the side door of a black Explorer Ford Transit" loading="lazy" width="1920" height="1080">
-              <img class="card__plan" src="assets/diagrams/7pass_overheads_seethru-ford-tarnsit.webp" alt="Overhead floor plan of the 7-passenger Ford Transit layout, seats up and folded for cargo" loading="lazy" width="810" height="691">
+          </div>
+        </article>
+
+        <article class="card reveal" data-group="ford">
+          <div class="card__media">
+            <img class="card__photo" src="assets/lifestyle/Explorer_Ford_Ladies_Shoppers_0285.jpeg" alt="Friends with shopping bags at the open rear doors of a silver Explorer Ford Transit outside a boutique" loading="lazy" width="600" height="400">
+            <img class="card__plan" src="assets/diagrams/7pass_overheads_seethru-ford-tarnsit.webp" alt="Overhead floor plan of the 7 passenger Ford Transit layout, with the seats up and folded for cargo" loading="lazy" width="810" height="691">
+            <div class="card__view" role="group" aria-label="Show photo or floor plan">
+              <button type="button" class="card__view-btn is-active" data-view="photo" aria-pressed="true">Photo</button>
+              <button type="button" class="card__view-btn" data-view="plan" aria-pressed="false">Floor plan</button>
             </div>
-            <div class="card__body">
-              <p class="card__make">Ford Transit</p>
-              <h3 class="card__name"><a href="https://www.explorervan.com/7-passenger-ford-transit/">7 Passenger</a></h3>
-              <p class="card__line">Walk-in headroom and a captain&#39;s lounge tuned for long, quiet miles.</p>
-              <dl class="card__specs"><div><dt>Seats</dt><dd>7</dd></div><div><dt>Platform</dt><dd>Ford Transit</dd></div></dl>
-              <div class="card__actions">
-                <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/customize-your-van/" data-lead="build-ford">Build this van</a>
-                <button class="link-arrow card__toggle" type="button" aria-pressed="false" data-plan-toggle>Floor plan</button>
-              </div>
+          </div>
+          <div class="card__body">
+            <p class="card__make">Ford Transit</p>
+            <h3 class="card__name"><a href="https://www.explorervan.com/7-passenger-ford-transit/">7 Passenger</a></h3>
+            <p class="card__line">Two captain's chairs in the second row and a rear sofa that folds down for cargo.</p>
+            <dl class="card__specs">
+              <div><dt>Seats</dt><dd>7</dd></div>
+              <div><dt>Platform</dt><dd>Ford Transit</dd></div>
+            </dl>
+            <div class="card__actions">
+              <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-card-ford-7">Design this van</a>
+              <a class="link-arrow" href="https://www.explorervan.com/7-passenger-ford-transit/">Explore</a>
             </div>
-          </article>
-          <article class="card reveal" data-group="ford">
-            <div class="card__media">
-              <img class="card__photo" src="assets/lifestyle/Explorer_Ford_Golf_0191.jpeg" alt="Golfers loading clubs into a silver Explorer Ford Transit beside a golf cart" loading="lazy" width="600" height="400">
-              <img class="card__plan" src="assets/diagrams/9pass_overheads_seethru-ford-tarnsit.webp" alt="Overhead floor plan of the 9-passenger Ford Transit layout, seats up and folded for cargo" loading="lazy" width="810" height="691">
+          </div>
+        </article>
+
+        <article class="card reveal" data-group="ford">
+          <div class="card__media">
+            <img class="card__photo" src="assets/lifestyle/Explorer_Ford_Golf_0191.jpeg" alt="Golfers loading clubs into a silver Explorer Ford Transit beside a golf cart" loading="lazy" width="600" height="400">
+            <img class="card__plan" src="assets/diagrams/9pass_overheads_seethru-ford-tarnsit.webp" alt="Overhead floor plan of the 9 passenger Ford Transit layout, with the seats up and folded for cargo" loading="lazy" width="810" height="691">
+            <div class="card__view" role="group" aria-label="Show photo or floor plan">
+              <button type="button" class="card__view-btn is-active" data-view="photo" aria-pressed="true">Photo</button>
+              <button type="button" class="card__view-btn" data-view="plan" aria-pressed="false">Floor plan</button>
             </div>
-            <div class="card__body">
-              <p class="card__make">Ford Transit</p>
-              <h3 class="card__name"><a href="https://www.explorervan.com/9-passenger-ford-transit/">9 Passenger</a></h3>
-              <p class="card__line">Tall-roof space for nine, with every seat a good one.</p>
-              <dl class="card__specs"><div><dt>Seats</dt><dd>9</dd></div><div><dt>Platform</dt><dd>Ford Transit</dd></div></dl>
-              <div class="card__actions">
-                <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/customize-your-van/" data-lead="build-ford">Build this van</a>
-                <button class="link-arrow card__toggle" type="button" aria-pressed="false" data-plan-toggle>Floor plan</button>
-              </div>
+          </div>
+          <div class="card__body">
+            <p class="card__make">Ford Transit</p>
+            <h3 class="card__name"><a href="https://www.explorervan.com/9-passenger-ford-transit/">9 Passenger</a></h3>
+            <p class="card__line">Four captain's chairs over two rows, plus a rear sofa that folds down for cargo.</p>
+            <dl class="card__specs">
+              <div><dt>Seats</dt><dd>9</dd></div>
+              <div><dt>Platform</dt><dd>Ford Transit</dd></div>
+            </dl>
+            <div class="card__actions">
+              <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-card-ford-9">Design this van</a>
+              <a class="link-arrow" href="https://www.explorervan.com/9-passenger-ford-transit/">Explore</a>
             </div>
-          </article>
-          <article class="card reveal" data-group="ford">
-            <div class="card__media">
-              <img class="card__photo" src="assets/lifestyle/Explorer_Ford_Boat_0015.jpeg" alt="An Explorer Ford Transit towing a boat outside a family home" loading="lazy" width="600" height="400">
+          </div>
+        </article>
+
+        <article class="card reveal" data-group="ford">
+          <div class="card__media">
+            <img class="card__photo" src="assets/lifestyle/Explorer_Ford_Boat_0015.jpeg" alt="An Explorer Ford Transit towing a boat outside a family home" loading="lazy" width="600" height="400">
+          </div>
+          <div class="card__body">
+            <p class="card__make">Ford Transit</p>
+            <h3 class="card__name"><a href="https://www.explorervan.com/ford-transit-factory-medium-roof/">Medium Roof</a></h3>
+            <p class="card__line">Ford's factory medium roof: more headroom than a low roof, a lower profile than a high roof.</p>
+            <dl class="card__specs">
+              <div><dt>Seats</dt><dd><a href="tel:+15742677666" data-lead="call-card-medium-roof">Ask a van specialist</a></dd></div>
+              <div><dt>Platform</dt><dd>Ford Transit, factory medium roof</dd></div>
+            </dl>
+            <div class="card__actions">
+              <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-card-medium-roof">Design this van</a>
+              <a class="link-arrow" href="https://www.explorervan.com/ford-transit-factory-medium-roof/">Explore</a>
             </div>
-            <div class="card__body">
-              <p class="card__make">Ford Transit</p>
-              <h3 class="card__name"><a href="https://www.explorervan.com/ford-transit-factory-medium-roof/">Medium Roof</a></h3>
-              <p class="card__line">A lower profile for the garage, with the same hand-finished cabin.</p>
-              <dl class="card__specs"><div><dt>Seats</dt><dd>Ask us</dd></div><div><dt>Platform</dt><dd>Ford Transit, factory medium roof</dd></div></dl>
-              <div class="card__actions">
-                <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/customize-your-van/" data-lead="build-ford">Build this van</a>
-              </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-group="sprinter">
+          <div class="card__media card__media--empty">
+            <span class="brand__globe" aria-hidden="true"></span>
+            <p class="card__note">Sprinter photo coming</p>
+          </div>
+          <div class="card__body">
+            <p class="card__make">Mercedes-Benz</p>
+            <h3 class="card__name"><a href="https://www.explorervan.com/mercedes-benz-sprinter/">Sprinter</a></h3>
+            <p class="card__line">Mercedes-Benz engineering, finished inside by Explorer.</p>
+            <dl class="card__specs">
+              <div><dt>Seats</dt><dd><a href="tel:+15742677666" data-lead="call-card-sprinter">Ask a van specialist</a></dd></div>
+              <div><dt>Platform</dt><dd>Mercedes-Benz Sprinter</dd></div>
+            </dl>
+            <div class="card__actions">
+              <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-card-sprinter">Design this van</a>
+              <a class="link-arrow" href="https://www.explorervan.com/mercedes-benz-sprinter/">Explore</a>
             </div>
-          </article>
-          <article class="card reveal" data-group="sprinter">
-            <div class="card__media">
-              <div class="card__placeholder" aria-hidden="true"><span class="brand__globe"></span></div>
-            </div>
-            <div class="card__body">
-              <p class="card__make">Mercedes-Benz</p>
-              <h3 class="card__name"><a href="https://www.explorervan.com/mercedes-benz-sprinter/">Sprinter</a></h3>
-              <p class="card__line">European engineering, finished the Explorer way.</p>
-              <dl class="card__specs"><div><dt>Seats</dt><dd>Ask us</dd></div><div><dt>Platform</dt><dd>Mercedes-Benz Sprinter</dd></div></dl>
-              <div class="card__actions">
-                <a class="btn btn--dark btn--sm" href="https://www.explorervan.com/customize-your-van/" data-lead="build-sprinter">Build this van</a>
-              </div>
-            </div>
-          </article>
+          </div>
+        </article>
+      </div>
+      <div class="cards__progress" aria-hidden="true" data-cards-progress><span></span></div>
+    </section>
+
+    <!-- Heritage: the reasons to call, moved up from secondary pages -->
+    <section class="why" id="why" aria-labelledby="why-title">
+      <div class="wrap why__inner">
+        <div class="why__head">
+          <p class="eyebrow reveal">Why Explorer</p>
+          <h2 id="why-title" class="h2 reveal">Warsaw, Indiana. <em>Since&nbsp;1980.</em></h2>
+          <p class="why__lede reveal">Explorer has been family-owned since November&nbsp;1, 1980, and has been an authorized GM and Ford upfitter since the 1980s.</p>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>100+</dt><dd>Craftsmen, more than half with 15 or more years of experience</dd></div>
+          <div><dt>90%</dt><dd>Of conversion parts made in-house</dd></div>
+          <div><dt>200+</dt><dd>Dealers</dd></div>
+          <div><dt>14&ndash;21</dt><dd>Days from build to delivery, in most cases</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Craftsmanship -->
+    <!-- Craftsmanship: the cabin details, photo first -->
     <section class="craft" id="craft" aria-labelledby="craft-title">
-      <div class="craft__banner">
-        <img src="assets/brand/EXPLORER-VANS-057.webp" alt="Diamond-quilted black leather captain's chair embroidered with the Explorer globe, under a skylight" loading="lazy" width="1920" height="1080">
-        <div class="craft__banner-copy wrap">
-          <p class="eyebrow reveal">Craftsmanship</p>
-          <h2 id="craft-title" class="h2 reveal">Stitched by hand.<br><em>Felt for miles.</em></h2>
-        </div>
+      <div class="wrap craft__head">
+        <p class="eyebrow reveal">Craftsmanship</p>
+        <h2 id="craft-title" class="h2 reveal">Stitched by hand. <em>Felt for miles.</em></h2>
       </div>
-
+      <figure class="craft__banner reveal">
+        <img src="assets/brand/EXPLORER-VANS-026.webp" alt="Pale diamond-quilted captain's chairs, the Explorer globe embroidered on each headrest, under a ceiling-mounted screen" loading="lazy" width="1920" height="1080">
+      </figure>
       <div class="features wrap">
         <article class="feature reveal">
-          <img src="assets/brand/EXPLORER-VANS-026.webp" alt="Rows of pale leather captain's chairs with diamond quilting and embroidered globes" loading="lazy" width="1920" height="1080">
-          <h3>Diamond-quilted leather</h3>
-          <p>Captain's chairs wrapped in quilted leather, each headrest embroidered with the globe.</p>
+          <img src="assets/brand/EXPLORER-VANS-098.webp" alt="A mother fastens an infant car seat beside black diamond-quilted captain's chairs with globe headrests" loading="lazy" width="1920" height="1080">
+          <h3>Quilted captain's chairs</h3>
+          <p>Diamond-quilted seats, each headrest embroidered with the Explorer globe.</p>
         </article>
         <article class="feature reveal">
-          <img src="assets/brand/EXPLORER-VANS-021.webp" alt="A ceiling-mounted screen showing golf, viewed from the rear seats" loading="lazy" width="1920" height="1080">
-          <h3>Rear-seat theatre</h3>
-          <p>A ceiling-mounted display, surround speakers and ambient lighting turn the drive into the event.</p>
+          <img src="assets/brand/EXPLORER-VANS-021.webp" alt="A ceiling-mounted screen showing golf, seen from the rear seats" loading="lazy" width="1920" height="1080">
+          <h3>Rear entertainment</h3>
+          <p>A ceiling-mounted screen with overhead speakers, one of the options in the configurator.</p>
         </article>
         <article class="feature reveal">
           <img src="assets/brand/EXPLORER-VANS-109.webp" alt="A hand touching a dashboard touchscreen showing smartphone apps" loading="lazy" width="1920" height="1080">
           <h3>Connected cockpit</h3>
-          <p>Smartphone integration up front, with the controls exactly where your hand expects them.</p>
+          <p>A touchscreen dash that puts your phone's apps where your hand expects them.</p>
         </article>
         <article class="feature reveal">
           <img src="assets/brand/EXPLORER-VANS-013.webp" alt="A large dash display showing a surround-view camera image" loading="lazy" width="1920" height="1080">
-          <h3>Confidence, all around</h3>
-          <p>Surround-view cameras make a full-size van feel effortless in the tightest valet lane.</p>
+          <h3>Surround view</h3>
+          <p>A camera view all the way around makes a full-size van easy to place in a tight valet lane.</p>
         </article>
       </div>
     </section>
 
-    <!-- Lifestyle -->
-    <section class="life" id="life" aria-labelledby="life-title">
-      <div class="wrap section-head section-head--split">
+    <!-- How it works: the site's own three steps, ending in the two lead actions -->
+    <section class="how light" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow reveal">How it works</p>
+          <h2 id="how-title" class="h2 reveal">Design&nbsp;it. Quote&nbsp;it. <em>Drive&nbsp;it.</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h3>Design your van</h3>
+            <p>Start from one of 15 builds across Chevrolet &amp; GMC, Ford Transit and Sprinter. Then choose from about 50 options, including colors, wheels, the X&#8209;SE package and rear entertainment.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h3>Get your quote</h3>
+            <p>Send your build and a dedicated regional expert becomes your personal advocate. Our sales representatives can come to you.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h3>Take delivery</h3>
+            <p>Your van is built in Warsaw, Indiana, and delivered in 14 to 21 days in most cases.</p>
+          </li>
+        </ol>
+        <div class="how__actions reveal">
+          <a class="btn btn--dark" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-steps">Design your van</a>
+          <a class="btn btn--outline btn--call" href="tel:+15742677666" data-lead="call-steps">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+            <span class="btn__stack"><span class="btn__label">Talk to a van specialist</span><span class="btn__num">574-267-7666</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery: the vans in real life -->
+    <section class="life" id="gallery" aria-labelledby="life-title">
+      <div class="wrap section-head life__head">
         <div>
           <p class="eyebrow reveal">Made for your life</p>
           <h2 id="life-title" class="h2 reveal">Every road. <em>Every reason.</em></h2>
         </div>
-        <p class="section-head__aside reveal">Tee times, tournaments, the school run and the long way home. An Explorer carries the people and the moments that matter.</p>
+        <div class="rail-nav">
+          <button type="button" class="rail-nav__btn" data-rail-prev aria-label="Previous photos" disabled>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button type="button" class="rail-nav__btn" data-rail-next aria-label="Next photos">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
       </div>
 
-      <div class="rail" tabindex="0" aria-label="Lifestyle gallery, scroll sideways">
+      <div class="rail" tabindex="0" role="region" aria-label="Photo gallery, scroll sideways" data-rail>
         <figure class="rail__item rail__item--tall">
           <img src="assets/brand/EXPLORER-VANS-035.webp" alt="Friends in green celebrate with a high five in the rear lounge" loading="lazy" width="1920" height="1080">
           <figcaption>Girls' weekend</figcaption>
@@ -244,12 +376,8 @@
           <img src="assets/lifestyle/Explorer_Chevy_Golf_0111-1024x682.jpeg" alt="Golfers loading clubs into a silver Explorer beside a golf cart" loading="lazy" width="1024" height="682">
           <figcaption>Clubhouse to clubhouse</figcaption>
         </figure>
-        <figure class="rail__item rail__item--tall">
-          <img src="assets/brand/EXPLORER-VANS-098.webp" alt="A mother fastens an infant car seat beside quilted captain's chairs" loading="lazy" width="1920" height="1080">
-          <figcaption>Precious cargo</figcaption>
-        </figure>
         <figure class="rail__item">
-          <img src="assets/lifestyle/Explorer_Chevy_Soccer_0697.jpg" alt="A soccer team and coach beside an Explorer with every door open" loading="lazy" width="1280" height="853">
+          <img src="assets/lifestyle/Explorer_Chevy_Soccer_Interior_09451.jpg" alt="A girls' soccer team cheering inside an Explorer's rear lounge" loading="lazy" width="800" height="533">
           <figcaption>Game day</figcaption>
         </figure>
         <figure class="rail__item rail__item--tall">
@@ -257,22 +385,29 @@
           <figcaption>Room for everything</figcaption>
         </figure>
         <figure class="rail__item">
-          <img src="assets/lifestyle/Explorer_Chevy_Shop_0034.jpg" alt="An Explorer conversion van parked outside a boutique storefront" loading="lazy" width="1280" height="853">
+          <img src="assets/lifestyle/Explorer_Chevy_Garage_01351.jpg" alt="A family and their dalmatian loading an Explorer in their garage" loading="lazy" width="800" height="533">
+          <figcaption>Family weekends</figcaption>
+        </figure>
+        <figure class="rail__item">
+          <img src="assets/brand/EXPLORER-VANS-017.webp" alt="Friends in green step out of a black Explorer, the Explorer badge on its rear door" loading="lazy" width="1920" height="1080">
           <figcaption>Out on the town</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Lead CTA -->
-    <section class="cta" id="build" aria-labelledby="cta-title">
+    <!-- Closing call to action -->
+    <section class="cta" id="start" aria-labelledby="cta-title">
       <div class="cta__globe" aria-hidden="true"></div>
       <div class="wrap cta__inner">
         <p class="eyebrow reveal">Start your build</p>
-        <h2 id="cta-title" class="cta__title reveal">Configure your<br><em>Explorer</em></h2>
-        <p class="cta__lede reveal">Design yours online in a few minutes, or talk to our sales team in Warsaw, Indiana today.</p>
+        <h2 id="cta-title" class="cta__title reveal">Design your<br><em>Explorer</em></h2>
+        <p class="cta__lede reveal">Build yours online, or talk it through with a van specialist in Warsaw, Indiana.</p>
         <div class="cta__actions reveal">
-          <a class="btn btn--gold" href="https://www.explorervan.com/customize-your-van/" data-lead="build-footer-cta">Build your van</a>
-          <a class="btn btn--ghost" href="tel:+15742677666" data-lead="call-footer-cta"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call 574-267-7666</a>
+          <a class="btn btn--primary" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-closing">Design your van</a>
+          <a class="btn btn--ghost btn--call" href="tel:+15742677666" data-lead="call-closing">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+            <span class="btn__stack"><span class="btn__label">Talk to a van specialist</span><span class="btn__num">574-267-7666</span></span>
+          </a>
         </div>
         <p class="cta__note reveal">Prefer to browse first? <a href="https://www.explorervan.com/request-a-brochure/">Request a brochure</a></p>
       </div>
@@ -294,7 +429,7 @@
         <div><dt>Service</dt><dd><a href="tel:+18009267685">800-926-7685</a></dd></div>
       </dl>
       <nav class="footer__links" aria-label="Footer">
-        <a href="https://www.explorervan.com/customize-your-van/">Build your van</a>
+        <a href="https://www.explorervan.com/build/Design%20Your%20Van/">Design your van</a>
         <a href="https://www.explorervan.com/request-a-brochure/">Request a brochure</a>
         <a href="https://www.explorervan.com/contact-us/">Contact</a>
       </nav>
@@ -302,12 +437,13 @@
     </div>
   </footer>
 
-  <!-- Mobile lead bar: the two actions the site exists for, always one tap away -->
-  <div class="leadbar" data-leadbar aria-label="Contact Explorer">
-    <a class="leadbar__call" href="tel:+15742677666" data-lead="call-bar"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call</a>
-    <a class="leadbar__build" href="https://www.explorervan.com/customize-your-van/" data-lead="build-bar">Build your van</a>
-  </div>
-
+  <!-- Phones: the two actions the site exists for, always one tap away -->
+  <aside class="leadbar" aria-label="Quick contact" data-leadbar>
+    <a class="leadbar__call" href="tel:+15742677666" data-lead="call-bar">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call
+    </a>
+    <a class="leadbar__design" href="https://www.explorervan.com/build/Design%20Your%20Van/" data-lead="design-bar">Design your van</a>
+  </aside>
 
   <script src="js/home.js" defer></script>
 </body>
