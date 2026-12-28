@@ -108,3 +108,4 @@ html:has(.isbuild) { scroll-padding-bottom: 96px; }
 @media (min-width: 900px) { .cfg__view.off { transform: none; visibility: visible; } .cfgbar .btn, .cfgbar .pri { flex: none; padding-inline: 2rem; } }
 .ticks::after { content: "seats"; position: absolute; left: 0; top: 11px; font-size: .75rem; line-height: 1.2; color: #55555b; }
 @media (max-width: 350px) { .cfgbar svg { display: none; } #step-base .opt > span { font-size: .8125rem; padding-inline: .5rem; } #step-base .opt small { font-size: .75rem; } }
+@media (min-width: 900px) and (max-width: 1150px) { #step-base .opt > span { font-size: .875rem; padding-inline: .6rem; } }

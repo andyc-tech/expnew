@@ -1,5 +1,5 @@
 // What the builder offers. Each seat count lists its roofs, with [picture length, overall length].
-// Lengths, heights and headroom for Chevrolet, GMC and Ford come from the spec tables on explorervan.com; Sprinter sizes are Mercedes cargo van figures from iSeeCars.
+// Lengths, heights and headroom for Chevrolet, GMC and Ford come from the spec tables on explorervan.com, except the 11 passenger Transit, which is the 2026 Ford long extended high roof van; Sprinter sizes are Mercedes cargo van figures from iSeeCars.
 window.BUILD = {
  "chevy": {
   "name": "Chevrolet & GMC",
@@ -130,10 +130,6 @@ window.BUILD = {
     "raised": [
      "130",
      "18 ft 4 in"
-    ],
-    "factory": [
-     "148",
-     "19 ft 8 in"
     ]
    },
    "9": {
@@ -152,8 +148,9 @@ window.BUILD = {
    },
    "11": {
     "factory": [
-     "148",
-     "19 ft 8 in"
+     "148x",
+     "22 ft",
+     "Ford's tallest roof, about 9 ft tall. The only roof Ford offers at this length."
     ]
    }
   },
@@ -168,7 +165,7 @@ window.BUILD = {
    ],
    "factory": [
     "Factory raised roof",
-    "Ford's own roof, 8 ft 3 in tall. The most headroom in a Transit, and taller doors."
+    "Ford's own roof, 8 ft 3 in tall. 6 ft of headroom, and taller doors."
    ]
   },
   "ups": [

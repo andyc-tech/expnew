@@ -33,7 +33,7 @@
     $("steps").innerHTML =
       step("base", "Make", `<div class="row">${Object.entries(vans).map(([k, x], i) => pick("base", k, x.make || x.name, x.car, i)).join("")}</div>`) +
       step("seats", "Seats", `<div class="row three">${["7", "9", "11"].map((n, i) => pick("seats", n, n, v.seats[n] ? len(n) + " long" : "Ford or Sprinter", i)).join("")}</div><p class="cap">Need 8 seats? Choose 9.</p>`) +
-      step("roof", "Roof", `<div class="row one">${Object.keys(roofs()).map((r, i) => pick("roof", r, ...v.roofs[r], i)).join("")}</div>`) +
+      step("roof", "Roof", `<div class="row one">${Object.keys(roofs()).map((r, i) => pick("roof", r, v.roofs[r][0], roofs()[r][2] || v.roofs[r][1], i)).join("")}</div>`) +
       step("color", "Color", `<div class="sw">${v.colors.map(([n, c], i) => `<label title="${esc(n)}"><input type="radio" id="color-${i}" name="color" value="${esc(n)}" aria-label="${esc(n)}" ${s.color === n ? "checked" : ""}><i style="--c:${c}"></i></label>`).join("")}</div><output>${esc(s.color)}</output>${v.more ? `<p class="cap">${v.more}</p>` : ""}`) +
       step("ups", "Popular upgrades", `<p class="cap">Every one already has ${esc(v.has)}. Add any of these, or skip ahead.</p><div class="row two">${upgrades().map(([n, d], i) => pick("ups", n, n, d, i, "checkbox", s.ups.includes(n))).join("")}</div>`);
     if (had) $(had)?.focus({ preventScroll: true });
