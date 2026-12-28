@@ -95,14 +95,14 @@
     if (!checkForm($("cfg"), $("err"))) return;
     fields.forEach((f) => { $(f).value = ""; }); save();
     $("done").hidden = false;
-    $("done").textContent = "This is a design preview, so nothing was sent. On the finished site, your van goes to a specialist, who answers with a price.";
+    $("done").textContent = "This is a design preview, so nothing was sent. On the finished site, your van goes to a specialist, who gets back to you within one business day.";
   });
 
   // On a phone the picture and the bottom bar step aside for the form
   const view = document.querySelector(".cfg__view"), bar = document.querySelector(".cfgbar");
   const aside = (el, line) => new IntersectionObserver(([e]) => el.classList.toggle("off", e.isIntersecting || e.boundingClientRect.top < 0), { rootMargin: line });
   aside(view, "0px 0px -45% 0px").observe($("summary"));
-  aside(bar, "0px 0px -15% 0px").observe($("price"));
+  aside(bar, "0px 0px -15% 0px").observe($("send"));
 
   // Keep choices and typed fields when a new version reloads the page
   const hot = window.claude?.hot;

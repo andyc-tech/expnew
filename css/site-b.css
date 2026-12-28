@@ -100,7 +100,7 @@ html:has(.isbuild) { scroll-padding-bottom: 96px; }
 /* Builder, round 3: after the reviews */
 .ruler { position: relative; margin-bottom: 1.35rem; } .ticks b { position: absolute; top: 11px; transform: translateX(-50%); font-size: .75rem; font-weight: 400; line-height: 1.2; color: #55555b; white-space: nowrap; transition: left .5s; } .ticks b::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 1.5px; height: 11px; background: #8a8a90; } .ticks b.on { color: #000; font-weight: 600; } .ticks b.on::before { background: #000; }
 .chg { grid-column: 1 / -1; font-size: .875rem; line-height: 1.35; color: #a3131a; font-weight: 600; margin: .25rem 0 0; } .chg:empty { display: none; }
-.fld input, #price { scroll-margin-top: 100px; } .step .row + .cap { margin-bottom: 0; }
+.fld input, #send { scroll-margin-top: 100px; } .step .row + .cap { margin-bottom: 0; }
 .cfg__view.off { transform: translateY(-115%); visibility: hidden; } .cfg__view { transition: transform .3s, visibility .3s; }
 .cfgbar .btn { padding-inline: .75rem; white-space: nowrap; } .cfgbar .pri { flex: 1; }
 @media (max-width: 899px) { .isbuild .top { position: absolute; } .cfg__view { top: 0; padding-top: calc(.35rem + env(safe-area-inset-top)); } .cfg__fig { height: min(23svh, 52vw); } }
