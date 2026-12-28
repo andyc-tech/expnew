@@ -86,3 +86,25 @@ html:has(.isbuild) { scroll-padding-bottom: 96px; }
 .intro .brk { font-size: clamp(2.4rem, 5.4vw, 5.25rem); }
 @media (max-width: 360px) { .vhero .brk { font-size: 2.2rem; } .tile__t { padding-inline: 0; } .tile__t strong { font-size: .875rem; hyphens: auto; } }
 @media (min-width: 900px) { .vhero.long .brk { font-size: clamp(3rem, 5.6vw, 5.2rem); } }
+
+/* Builder, round 2: shorter lists, length ruler */
+.row.three { grid-template-columns: repeat(3, 1fr); } .row.two { grid-template-columns: 1fr 1fr; } .row.one { grid-template-columns: 1fr; }
+.opt small { margin-top: .15rem; line-height: 1.35; } .row.three .opt > span { padding-inline: .8rem; }
+.step .cap { margin-top: .6rem; } .row.two .opt > span { justify-content: flex-start; height: 100%; padding: .8rem 2.6rem .8rem .9rem; }
+.row.two .opt > span::before { content: ""; position: absolute; right: .8rem; top: .85rem; width: 22px; height: 22px; border: 1.5px solid #6a6a70; border-radius: 50%; } .row.two .opt input:checked + span::before { background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='2.2' d='m5.5 10.2 3 3 6-6'/%3E%3C/svg%3E") center/contain; border-color: var(--red); }
+.ruler { height: 9px; } .ruler i { display: block; height: 9px; border: solid #000; border-width: 0 1.5px; background: linear-gradient(#000, #000) center/100% 1.5px no-repeat; transition: width .5s; }
+.cfg__view { grid-template-rows: 1fr auto auto; } .cfg__cap { margin-top: .35rem; } .cfg__fig { height: min(29svh, 62vw); }
+.cfgbar .btn { flex: 1; } .cfgbar .pri { flex: 1.8; }
+@media (min-width: 900px) { .cfg__fig { height: auto; } .cfgbar { justify-content: flex-end; } .cfgbar .btn { flex: none; } .ruler { margin-top: 1rem; } }
+#step-base .row { grid-template-columns: repeat(3, 1fr); } #step-base .opt > span, #step-seats .opt > span { justify-content: flex-start; height: 100%; padding: .75rem .7rem; } @media (max-width: 500px) { #step-base .opt > span { font-size: .9375rem; } .cfg__pick { padding-top: 1.75rem; } .step { margin-top: 2.25rem; } }
+/* Builder, round 3: after the reviews */
+.ruler { position: relative; margin-bottom: 1.35rem; } .ticks b { position: absolute; top: 11px; transform: translateX(-50%); font-size: .75rem; font-weight: 400; line-height: 1.2; color: #55555b; white-space: nowrap; transition: left .5s; } .ticks b::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 1.5px; height: 11px; background: #8a8a90; } .ticks b.on { color: #000; font-weight: 600; } .ticks b.on::before { background: #000; }
+.chg { grid-column: 1 / -1; font-size: .875rem; line-height: 1.35; color: #a3131a; font-weight: 600; margin: .25rem 0 0; } .chg:empty { display: none; }
+.fld input, #price { scroll-margin-top: 100px; } .step .row + .cap { margin-bottom: 0; }
+.cfg__view.off { transform: translateY(-115%); visibility: hidden; } .cfg__view { transition: transform .3s, visibility .3s; }
+.cfgbar .btn { padding-inline: .75rem; white-space: nowrap; } .cfgbar .pri { flex: 1; }
+@media (max-width: 899px) { .isbuild .top { position: absolute; } .cfg__view { top: 0; padding-top: calc(.35rem + env(safe-area-inset-top)); } .cfg__fig { height: min(23svh, 52vw); } }
+@media (max-width: 899px) and (min-width: 600px) and (max-height: 500px) { .cfg { grid-template-columns: 1fr 1fr; } .cfg__view, .cfg__view.off { height: 100svh; align-self: start; padding-bottom: 5rem; border: 0; transform: none; visibility: visible; } .cfg__fig { height: auto; min-height: 0; } }
+@media (min-width: 900px) { .cfg__view.off { transform: none; visibility: visible; } .cfgbar .btn, .cfgbar .pri { flex: none; padding-inline: 2rem; } }
+.ticks::after { content: "seats"; position: absolute; left: 0; top: 11px; font-size: .75rem; line-height: 1.2; color: #55555b; }
+@media (max-width: 350px) { .cfgbar svg { display: none; } #step-base .opt > span { font-size: .8125rem; padding-inline: .5rem; } #step-base .opt small { font-size: .75rem; } }
