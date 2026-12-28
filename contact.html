@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact Explorer Van</title>
+<meta name="claude:search" content="Contact page with sales, parts and service numbers, the factory address and a short form that also handles brochure requests. Part of a design proposal for the Explorer Van website: black and white with a tail-light red accent. Also known as a website mockup or prototype.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="assets/brand/explorer-van-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600;700&display=swap">
+<link rel="stylesheet" href="css/samples.css">
+<link rel="stylesheet" href="css/sample-b.css">
+<link rel="stylesheet" href="css/site-b.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top__in"><a class="brand" href="sample-b.html" aria-label="Explorer Van home"><img src="img/logo.svg" alt="Explorer, America&#39;s Van" width="349" height="38"></a><nav class="links" aria-label="Primary"><a href="vans.html">Vans</a><a href="gallery.html">Gallery</a><a href="why.html">Why Explorer</a><a href="contact.html" aria-current=page>Contact</a></nav><div class="top__r"><a class="calltop" href="tel:+15742677666" data-lead="call-header" aria-label="Talk to a van specialist, 574-267-7666"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span>574-267-7666</span></a><a class="btn pri" href="build.html" data-lead="design-header">Design your van</a></div><button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"></button></div>
+  <div class="menu" id="menu" hidden><nav aria-label="Menu"><a href="vans.html">Vans</a><a href="gallery.html">Gallery</a><a href="why.html">Why Explorer</a><a href="contact.html" aria-current=page>Contact</a><a href="contact.html#brochure" data-lead="brochure-menu">Request a brochure</a></nav><div class="actions"><a class="btn pri" href="build.html" data-lead="design-menu">Design your van</a><a class="btn sec" href="tel:+15742677666" data-lead="call-menu"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span><small>Talk to a van specialist</small>574-267-7666</span></a></div></div>
+</header>
+<main id="main">
+<section class="phead"><div class="wrap"><h1 class="brk"><span>Talk to</span> <b>Explorer</b></h1></div></section>
+<nav class="lines" aria-label="Phone lines"><a class="lines__s" href="tel:+15742677666" data-lead="call-contact"><span>Sales</span><strong>574-267-7666</strong><em>Buying or designing a van</em></a><a href="tel:+18009267685"><span>Service</span><strong>800-926-7685</strong><em>Repairs and warranty</em></a><a href="tel:+18009267878"><span>Parts</span><strong>800-926-7878</strong><em>Parts for your Explorer</em></a></nav>
+<section class="paper"><div class="wrap split top0"><form id="cform" novalidate><h2 class="h">Send us a note</h2>
+<fieldset class="opts"><legend>What do you need?</legend><label class="opt"><input type="radio" name="about" id="a-quote" value="quote" checked><span>Help choosing a van</span></label><label class="opt"><input type="radio" name="about" id="a-brochure" value="brochure" ><span>A brochure</span></label><label class="opt"><input type="radio" name="about" id="a-service" value="service" ><span>Parts or service</span></label></fieldset>
+<fieldset class="opts" id="which" hidden><legend>Which brochure?</legend><label class="opt"><input type="checkbox" name="van" id="v-c" value="Chevrolet &amp; GMC"><span>Chevrolet &amp; GMC</span></label><label class="opt"><input type="checkbox" name="van" id="v-f" value="Ford Transit"><span>Ford Transit</span></label><label class="opt"><input type="checkbox" name="van" id="v-m" value="Mercedes-Benz"><span>Mercedes-Benz</span></label></fieldset>
+<div class="flds"><label class="fld" for="c-name"><span>Name</span><input id="c-name" name="c-name" type="text" autocomplete="name" required ></label><label class="fld" for="c-phone"><span>Phone</span><input id="c-phone" name="c-phone" type="tel" autocomplete="tel" required ></label><label class="fld" for="c-email"><span>Email</span><input id="c-email" name="c-email" type="email" autocomplete="email" required ></label><label class="fld" for="c-zip"><span>ZIP code</span><input id="c-zip" name="c-zip" type="text" autocomplete="postal-code" required inputmode="numeric" maxlength="10"></label><label class="fld full" for="c-note"><span>Message (optional)</span><textarea id="c-note" name="c-note" rows="4"></textarea></label></div>
+<p class="err" role="alert"></p><button class="btn pri" type="submit" data-lead="contact-submit">Send</button><p class="done" role="status" hidden></p></form>
+<div class="visit"><h2 class="h">Visit the factory</h2><address>2749 N. Fox Farm Road<br>Warsaw, Indiana 46580</address><p>Every Explorer is built here. Call before you come and we will arrange a tour.</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=2749+N+Fox+Farm+Road+Warsaw+IN+46580">Get directions</a></p><img src="assets/lifestyle/Explorer_Ford_Boat_0015.jpeg" alt="An Explorer Ford Transit towing a boat outside a family home" width="1280" height="853" loading="lazy"></div></div></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="sample-b.html" aria-label="Explorer Van home"><img src="img/logo.svg" alt="Explorer, America&#39;s Van" width="349" height="38"></a><address>2749 N. Fox Farm Road<br>Warsaw, Indiana 46580</address></div>
+    <dl><div><dt>Sales</dt><dd><a href="tel:+15742677666" data-lead="call-footer">574-267-7666</a></dd></div><div><dt>Parts</dt><dd><a href="tel:+18009267878">800-926-7878</a></dd></div><div><dt>Service</dt><dd><a href="tel:+18009267685">800-926-7685</a></dd></div></dl>
+    <nav aria-label="Footer"><a class="" href="build.html" data-lead="design-footer">Design your van</a><a href="vans.html">Vans</a><a href="gallery.html">Gallery</a><a href="why.html">Why Explorer</a><a href="contact.html" aria-current=page>Contact</a><a href="contact.html#brochure" data-lead="brochure-footer">Request a brochure</a></nav>
+    <p>&copy; 2026 Explorer Van. All rights reserved.</p>
+  </div>
+</footer>
+<aside class="leadbar" aria-label="Quick contact"><a class="btn sec" href="tel:+15742677666" data-lead="call-bar"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call</a><a class="btn pri" href="build.html" data-lead="design-bar">Design your van</a></aside>
+<script src="js/samples.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/contact.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

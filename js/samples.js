@@ -69,7 +69,7 @@
   const bar = $(".leadbar"), seen = new Set();
   const lead = new IntersectionObserver((es) => {
     es.forEach((e) => seen[e.isIntersecting ? "add" : "delete"](e.target));
-    bar.classList.toggle("on", !seen.size);
+    bar?.classList.toggle("on", !seen.size);
   });
   $$("main .actions[data-both]").forEach((a) => lead.observe(a));
 
